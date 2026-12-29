@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Hassan 👋
 
-<!--
-**Hassan-mahmoud33/Hassan-mahmoud33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### I'm an IT student (AI) at New Cairo Technological University, focused on **Computer Vision** and **Machine Learning**.
+### I also have experience with **NLP**, training models with Hugging Face Transformers.
 
-Here are some ideas to get you started:
+## Featured projects
+- [Fruit Freshness Detection](https://github.com/Hassan-mahmoud33/fruits-freshness-detection): YOLO26n + ByteTrack
+- [Food Calorie Estimation](https://github.com/Hassan-mahmoud33/calories-estimation): YOLO26n-seg + Streamlit
+- [Car Counting and Speed Estimation](https://github.com/Hassan-mahmoud33/cars-counting-speed-estimation): YOLO26n + OpenCV
+- [Sign Language Digits](https://github.com/Hassan-mahmoud33/sign-language-digits-recognition): EfficientNetB2 + FastAPI
+- [Obesity Risk Classification](https://github.com/Hassan-mahmoud33/Classify-Obesity-Risk-Sklearn): XGBoost
+- [House Price Prediction](https://github.com/Hassan-mahmoud33/Housing-Prices-Sklearn): CatBoost
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, OpenCV, YOLO, TensorFlow, Scikit-learn, Hugging Face (NLP), FastAPI, Docker
+
+Currently learning **PyTorch** and **LLMs**.
+
+📫 hassan.ghazala.ai@gmail.com · [LinkedIn](https://linkedin.com/in/hassan-ghazala-ai) · [Kaggle](https://kaggle.com/hassanmahmoud33)
